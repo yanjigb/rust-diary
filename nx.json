@@ -19,7 +19,8 @@
           "watchDepsName": "watch-deps"
         }
       }
-    }
+    },
+    "@monodon/rust"
   ],
   "nxCloudId": "6b1a1e89bbfb1d889498219f",
   "analytics": false
