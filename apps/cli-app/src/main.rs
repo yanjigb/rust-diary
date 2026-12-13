@@ -47,7 +47,7 @@ struct CLI {
 }
 
 fn main() {
-    let cli = CLI::parse();
+    let cli = CLI::parse();m
     let path = cli.path.unwrap_or(PathBuf::from("."));
 
     if let Ok(does_exist) = fs::exists(&path) {
